@@ -1,0 +1,12 @@
+{
+  "name": "credential-registry-blockchain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Verifiable academic credential registry smart contract project",
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test -vv",
+    "coverage": "forge coverage",
+    "install:contracts": "forge install OpenZeppelin/openzeppelin-contracts --no-commit && forge install foundry-rs/forge-std --no-commit"
+  }
+}
